@@ -125,7 +125,7 @@ const stack = [
   },
   {
     label: "Back-End",
-    items: ["PHP & Laravel", "MySQL", "REST APIs", "Node.js", ".NET & K2"],
+    items: ["PHP & Laravel", "MySQL", "Node.js", ".NET & K2"],
     glow: "from-orange-500/20 to-amber-500/10",
     accent: "text-orange-300",
     border: "hover:border-orange-500/40",
@@ -133,7 +133,7 @@ const stack = [
   },
   {
     label: "AI & Tools",
-    items: ["Claude & ChatGPT", "Prompt Engineering", "Git & GitHub", "Postman", "Figma", "Raspberry Pi"],
+    items: ["Claude & ChatGPT", "Prompt Engineering", "Git & GitHub", "Postman", "Raspberry Pi"],
     glow: "from-violet-500/20 to-blue-500/10",
     accent: "text-violet-300",
     border: "hover:border-violet-500/40",
