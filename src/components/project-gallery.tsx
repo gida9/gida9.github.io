@@ -56,7 +56,7 @@ export function ProjectGallery({ images, accent, modules }: Props) {
         )}
       </div>
 
-      <div className="group/gallery relative mt-3 overflow-hidden rounded-2xl border border-white/10 bg-white">
+      <div className="group/gallery relative mt-3 overflow-hidden rounded-2xl border border-white/10 bg-[#0d0d16]">
         <a href={screenshotUrl(current.file)} target="_blank" rel="noreferrer" aria-label="Open full-size screenshot">
           <img
             key={current.file}
@@ -110,7 +110,7 @@ export function ProjectGallery({ images, accent, modules }: Props) {
               type="button"
               onClick={() => setIndex(i)}
               aria-label={img.caption}
-              className={`shrink-0 overflow-hidden rounded-lg border bg-white transition ${
+              className={`shrink-0 overflow-hidden rounded-lg border bg-black/40 transition ${
                 i === index ? "border-fuchsia-400 opacity-100" : "border-white/10 opacity-50 hover:opacity-90"
               }`}
             >

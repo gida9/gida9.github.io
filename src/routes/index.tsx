@@ -13,7 +13,14 @@ import {
   Lock,
   X,
   Check,
-  Sparkles,
+  Workflow,
+  CodeXml,
+  Server,
+  Cpu,
+  CircuitBoard,
+  House,
+  Boxes,
+  Plug,
 } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion";
 import { useState, useRef, useEffect, useCallback } from "react";
@@ -68,11 +75,11 @@ const education = [
 ];
 
 const courses = [
-  { name: "Embedded Systems & IoT", org: "Tuwaiq Academy" },
-  { name: "Sensors with Raspberry Pi", org: "Workshop" },
-  { name: "Home Assistant Setup", org: "Self-paced" },
-  { name: "Virtualization with VirtualBox", org: "Workshop" },
-  { name: "API Testing with Postman", org: "Self-paced" },
+  { name: "Embedded Systems & IoT", org: "Tuwaiq Academy", icon: Cpu },
+  { name: "Sensors with Raspberry Pi", org: "Workshop", icon: CircuitBoard },
+  { name: "Home Assistant Setup", org: "Self-paced", icon: House },
+  { name: "Virtualization with VirtualBox", org: "Workshop", icon: Boxes },
+  { name: "API Testing with Postman", org: "Self-paced", icon: Plug },
 ];
 
 const skills = [
@@ -105,7 +112,7 @@ const stack = [
     glow: "from-pink-500/20 to-purple-500/10",
     accent: "text-pink-300",
     border: "hover:border-pink-500/40",
-    icon: "🗺️",
+    icon: Workflow,
   },
   {
     label: "Front-End",
@@ -113,7 +120,7 @@ const stack = [
     glow: "from-teal-500/20 to-cyan-500/10",
     accent: "text-teal-300",
     border: "hover:border-teal-500/40",
-    icon: "⚡",
+    icon: CodeXml,
   },
   {
     label: "Back-End",
@@ -121,7 +128,7 @@ const stack = [
     glow: "from-orange-500/20 to-amber-500/10",
     accent: "text-orange-300",
     border: "hover:border-orange-500/40",
-    icon: "🔧",
+    icon: Server,
   },
   {
     label: "Tools & IoT",
@@ -129,7 +136,7 @@ const stack = [
     glow: "from-violet-500/20 to-blue-500/10",
     accent: "text-violet-300",
     border: "hover:border-violet-500/40",
-    icon: "🤖",
+    icon: Cpu,
   },
 ];
 
@@ -786,7 +793,7 @@ function Index() {
                 Enterprise systems, workforce tools, and digital experiences — selected projects with GitHub repositories and internal work.
               </p>
             </div>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-3 md:shrink-0 md:flex-nowrap">
               {categories.map((c) => {
                 const active = filter === c;
                 const count = c === "All" ? projects.length : projects.filter((p) => p.category === c).length;
@@ -942,7 +949,9 @@ function Index() {
                     />
 
                     <div className="relative">
-                      <span className="block text-2xl transition-transform duration-300 group-hover:scale-110">{g.icon}</span>
+                      <span className={`flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 ${g.accent} transition-transform duration-300 group-hover:scale-110`}>
+                        <g.icon className="h-5 w-5" strokeWidth={1.75} />
+                      </span>
                       <p className={`mt-3 font-mono text-[10px] uppercase tracking-[0.25em] ${g.accent}`}>
                         {String(i + 1).padStart(2, "0")}
                       </p>
@@ -1021,19 +1030,14 @@ function Index() {
                     style={{ background: "rgba(255,255,255,0.03)" }}
                   >
                     <div className="flex items-center gap-4">
-                      <span
-                        className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-mono text-[10px] font-bold text-black ${
-                          ["bg-pink-400", "bg-teal-300", "bg-orange-300", "bg-violet-300", "bg-amber-300"][i % 5]
-                        }`}
-                      >
-                        {String(i + 1).padStart(2, "0")}
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-fuchsia-300">
+                        <c.icon className="h-[18px] w-[18px]" strokeWidth={1.75} />
                       </span>
                       <div>
                         <p className="text-sm font-medium text-white/90">{c.name}</p>
                         <p className="font-mono text-[10px] uppercase tracking-widest text-white/40">{c.org}</p>
                       </div>
                     </div>
-                    <Sparkles className="h-4 w-4 shrink-0 text-fuchsia-400" />
                   </div>
                 </Reveal>
               ))}
