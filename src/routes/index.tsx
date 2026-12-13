@@ -21,6 +21,7 @@ import {
   House,
   Boxes,
   Plug,
+  Bot,
 } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion";
 import { useState, useRef, useEffect, useCallback } from "react";
@@ -36,15 +37,15 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "Ghaida Altukhaim — Product Manager · Front-End Developer · IT Planning",
+          "Ghaida Altukhaim — Technical Product Manager · Workflow & Systems Design · AI-Assisted Development",
       },
       {
         name: "description",
         content:
-          "Ghaida Altukhaim’s portfolio spanning product management, front-end development, IT planning, technical project delivery, and project coordination in Riyadh.",
+          "Ghaida Altukhaim is a technical product manager in Riyadh who builds business systems from scratch: workflow and system design, AI-assisted development, IT planning and project coordination.",
       },
       { property: "og:title", content: "Ghaida Altukhaim — Projects & Portfolio" },
-      { property: "og:description", content: "Explore Ghaida Altukhaim’s work across product management, technical project delivery, project coordination, front-end development, and enterprise systems." },
+      { property: "og:description", content: "ERP, workforce management, restaurant ordering and IoT systems — designed from the workflow up and built with AI-assisted development." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -57,12 +58,12 @@ const categories: Array<"All" | Category> = ["All", "Front-end", "Back-end", "Io
 
 const experiences = [
   {
-    role: "Technical Support · Product & IT Planning",
-    company: "Electronic Warehouses for IT",
+    role: "Technical Support · Frontend Developer · IT Planning & Product",
+    company: "Electronic Warehouses for IT (M5azn)",
     location: "Riyadh, SA",
     period: "Present",
-    tags: ["Product", "Front-End", "IT Planning", "Project Coordination"],
-    desc: "Owning roadmaps and requirements, shipping front-end work, and planning IT operations — bridging engineering, support, and stakeholders to refine the end-user experience.",
+    tags: ["Product", "Workflow Design", "AI-Assisted Development", "IT Planning", "IT Operations"],
+    desc: "Designing and building business systems from the workflow up: mapping processes, roles and approvals, then delivering them with AI-assisted development, testing and rollout. Leading TWSAA Monitor end to end, coordinating improvements across the company's ERP and e-commerce platforms, and supporting IT operations day to day.",
   },
 ];
 
@@ -70,7 +71,7 @@ const education = [
   {
     degree: "Computer Programming Technology",
     school: "Imam Muhammad ibn Saud Islamic University",
-    period: "GPA 4.98 / 5.00",
+    period: "GPA 4.98 / 5.00 · Class of 2023",
   },
 ];
 
@@ -83,18 +84,18 @@ const courses = [
 ];
 
 const skills = [
-  "Product Strategy",
+  "Product Management",
+  "Workflow Design",
+  "AI-Assisted Development",
+  "Prompt Engineering",
   "Project Coordination",
-  "Front-End",
-  "JavaScript",
-  "React",
-  "User Experience",
-  "Laravel",
-  "Node.js",
   "IT Planning",
-  "Raspberry Pi",
-  "Figma",
-  "Accessibility",
+  "IT Operations",
+  "Requirements Analysis",
+  "ERP Systems",
+  "Laravel",
+  "Vue.js",
+  "React",
 ];
 
 const skillDots = [
@@ -108,7 +109,7 @@ const skillDots = [
 const stack = [
   {
     label: "Product & Planning",
-    items: ["Roadmapping", "Requirements", "IT Planning", "Stakeholders"],
+    items: ["Roadmapping", "Requirements", "Workflow Design", "IT Planning", "Stakeholders"],
     glow: "from-pink-500/20 to-purple-500/10",
     accent: "text-pink-300",
     border: "hover:border-pink-500/40",
@@ -116,7 +117,7 @@ const stack = [
   },
   {
     label: "Front-End",
-    items: ["HTML", "CSS", "JavaScript", "React", "A11y"],
+    items: ["HTML & CSS", "JavaScript", "TypeScript", "Vue.js", "React"],
     glow: "from-teal-500/20 to-cyan-500/10",
     accent: "text-teal-300",
     border: "hover:border-teal-500/40",
@@ -124,19 +125,19 @@ const stack = [
   },
   {
     label: "Back-End",
-    items: ["Laravel", "Node.js", ".NET", "K2"],
+    items: ["PHP & Laravel", "MySQL", "REST APIs", "Node.js", ".NET & K2"],
     glow: "from-orange-500/20 to-amber-500/10",
     accent: "text-orange-300",
     border: "hover:border-orange-500/40",
     icon: Server,
   },
   {
-    label: "Tools & IoT",
-    items: ["Git", "Postman", "Figma", "Raspberry Pi", "Python"],
+    label: "AI & Tools",
+    items: ["Claude & ChatGPT", "Prompt Engineering", "Git & GitHub", "Postman", "Figma", "Raspberry Pi"],
     glow: "from-violet-500/20 to-blue-500/10",
     accent: "text-violet-300",
     border: "hover:border-violet-500/40",
-    icon: Cpu,
+    icon: Bot,
   },
 ];
 
@@ -502,7 +503,7 @@ function Index() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-teal-400" />
             </span>
-            Available — Riyadh · Remote
+            Open to Product, Project & IT roles — Riyadh
           </div>
         </motion.div>
 
@@ -563,9 +564,9 @@ function Index() {
             className="flex flex-col gap-6 md:w-64"
           >
             {[
-              { num: "01", title: "Product Manager", color: "from-fuchsia-500 to-pink-500", label: "text-fuchsia-300", accent: "border-fuchsia-500/30 bg-fuchsia-500/10" },
-              { num: "02", title: "Front-End Developer", color: "from-violet-500 to-blue-500", label: "text-violet-300", accent: "border-violet-500/30 bg-violet-500/10" },
-              { num: "03", title: "IT Planning", color: "from-cyan-500 to-teal-500", label: "text-cyan-300", accent: "border-cyan-500/30 bg-cyan-500/10" },
+              { num: "01", title: "Technical Product Manager", color: "from-fuchsia-500 to-pink-500", label: "text-fuchsia-300", accent: "border-fuchsia-500/30 bg-fuchsia-500/10" },
+              { num: "02", title: "Workflow & Systems Design", color: "from-violet-500 to-blue-500", label: "text-violet-300", accent: "border-violet-500/30 bg-violet-500/10" },
+              { num: "03", title: "AI-Assisted Development", color: "from-cyan-500 to-teal-500", label: "text-cyan-300", accent: "border-cyan-500/30 bg-cyan-500/10" },
             ].map((e, i) => (
               <motion.div
                 key={e.num}
@@ -610,7 +611,7 @@ function Index() {
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               className="absolute -bottom-4 left-4 z-10 rounded-2xl border border-violet-400/30 bg-violet-400/20 px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-widest text-violet-200 backdrop-blur-md"
             >
-              PM · Front-End · IT
+              Product · Workflow · AI
             </motion.div>
           </motion.div>
 
@@ -622,14 +623,14 @@ function Index() {
             className="flex flex-col gap-8 md:w-64"
           >
             <p className="text-sm leading-relaxed text-white/60">
-              Fusing strategic product thinking with precision front-end craft — shipping vivid, accessible interfaces and operational systems from{" "}
+              I build business systems from scratch: mapping the workflow first, then delivering it with AI-assisted development, from requirements to launch. Based in{" "}
               <span className="font-medium text-white underline decoration-fuchsia-500 underline-offset-4">Riyadh, SA</span>.
             </p>
 
             <div className="grid grid-cols-3 gap-4">
-              <Stat value="6+" label="Projects" dot="bg-pink-500" />
+              <Stat value="6" label="Projects" dot="bg-pink-500" />
               <Stat value="4.98" label="GPA" dot="bg-teal-400" />
-              <Stat value="15+" label="Tools" dot="bg-violet-400" />
+              <Stat value="191" label="Automated tests" dot="bg-violet-400" />
             </div>
 
             <div className="flex flex-col gap-3">
@@ -1071,7 +1072,7 @@ function Index() {
                     backgroundClip: "text",
                   }}
                 >
-                  Let's build the future together
+                  Let's build your next system
                 </h2>
                 <a
                   href="mailto:ghaidarashed1@gmail.com"

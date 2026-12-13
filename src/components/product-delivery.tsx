@@ -1,4 +1,4 @@
-import { ClipboardList, Route, Target, ArrowUpRight, Check } from "lucide-react";
+import { Workflow, Sparkles, Target, ArrowUpRight, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const focusAreas = [
@@ -6,34 +6,34 @@ const focusAreas = [
     title: "Product Management",
     icon: Target,
     accent: "text-pastel-rose",
-    description: "Connecting business needs with useful, technically grounded product decisions.",
-    items: ["Requirements & user needs", "Roadmaps & feature priorities", "Business-to-technical alignment"],
+    description: "Turning business needs into clear priorities and taking products from the first requirement to launch.",
+    items: ["Requirements & user stories", "Roadmaps & release planning", "Stakeholder coordination & rollout"],
   },
   {
-    title: "Technical Project Management",
-    icon: Route,
+    title: "Workflow & Systems Design",
+    icon: Workflow,
     accent: "text-pastel-blue",
-    description: "Bringing a development perspective to planning and delivering technical work.",
-    items: ["Scope & delivery planning", "Milestones & dependencies", "Risks, issues & release readiness"],
+    description: "Mapping how work really moves before anything is built, so the system fits the business.",
+    items: ["Process mapping & system flows", "Roles, permissions & approvals", "Data and module structure"],
   },
   {
-    title: "Project Coordination",
-    icon: ClipboardList,
+    title: "AI-Assisted Development",
+    icon: Sparkles,
     accent: "text-pastel-lilac",
-    description: "Keeping communication, follow-ups, and project information connected.",
-    items: ["Stakeholder communication", "Task & action-item follow-up", "Progress updates & documentation"],
+    description: "Building as a developer alongside AI, with prompt engineering, review and automated testing.",
+    items: ["Prompt engineering", "AI code generation & review", "Automated testing before release"],
   },
 ];
 
 export function ProductDelivery() {
   return (
     <div className="mt-20 border-t border-border pt-12 text-foreground">
-      <p className="font-mono text-xs uppercase text-pastel-lilac">Product · Delivery · Coordination</p>
+      <p className="font-mono text-xs uppercase text-pastel-lilac">Product · Workflow · AI</p>
       <div className="mt-4 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
         <div className="max-w-2xl">
           <h3 className="font-display-syne text-3xl font-bold leading-tight md:text-4xl">Beyond the interface</h3>
           <p className="mt-4 text-sm leading-relaxed text-foreground/70">
-            My work connects product thinking, front-end development, IT planning, and project coordination. I bring a technical perspective to turning business needs into clear priorities and connected delivery.
+            I build business systems from scratch. I map the workflow first, define the product around it, then build and test it as a developer working alongside AI, keeping business and technical teams aligned from planning to launch.
           </p>
         </div>
         <Button asChild variant="outline" className="shrink-0 self-start md:self-auto">
@@ -64,7 +64,7 @@ export function ProductDelivery() {
       <div className="mt-10 border-y border-border py-6">
         <p className="font-mono text-xs uppercase text-pastel-mint">Technical context from my projects</p>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/70">
-          Twsaa ERP connects finance, HR, attendance, and approval workflows. Employee Monitoring combines desktop applications, APIs, and an administration dashboard. DineQR brings ordering, kitchen, waiter, and cashier workflows into one platform.
+          Twsaa ERP brings Operations, HR, Accounting and CRM into one system. TWSAA Monitor combines a Windows/macOS desktop app, a Laravel API and a bilingual Vue dashboard. DineQR connects ordering, kitchen, waiter, Drive-Thru and cashier workflows in one platform.
         </p>
       </div>
     </div>
